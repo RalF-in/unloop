@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Unloop</string>
+    <string name="tile_label">Focus Mode</string>
+    <string name="accessibility_service_label">Unloop Focus Guard</string>
+    <string name="accessibility_service_description">Detects when a tracked app opens or reaches its time limit during Focus Mode so Unloop can instantly return you to the home screen and enforce the cooldown period.</string>
+    <string name="notification_listener_label">Unloop Notification Shield</string>
+</resources>
